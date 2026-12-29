@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <TextureView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Top compact status / feature toggles -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="#88000000"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <ToggleButton
+            android:id="@+id/btnNatural"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:checked="true"
+            android:textAllCaps="false"
+            android:textOff="@string/mode_natural"
+            android:textOn="@string/mode_natural"
+            android:textSize="11sp" />
+
+        <ToggleButton
+            android:id="@+id/btnDenoise"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:checked="true"
+            android:textAllCaps="false"
+            android:textOff="@string/mode_denoise"
+            android:textOn="@string/mode_denoise"
+            android:textSize="11sp" />
+
+        <ToggleButton
+            android:id="@+id/btnClarity"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:checked="true"
+            android:textAllCaps="false"
+            android:textOff="@string/mode_clarity"
+            android:textOn="@string/mode_clarity"
+            android:textSize="11sp" />
+
+        <ToggleButton
+            android:id="@+id/btnStabilizer"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:checked="true"
+            android:textAllCaps="false"
+            android:textOff="@string/mode_stabilizer"
+            android:textOn="@string/mode_stabilizer"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Bottom shutter bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#88000000"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginEnd="24dp"
+            android:text="@string/switch_cam"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnCapture"
+            android:layout_width="96dp"
+            android:layout_height="64dp"
+            android:backgroundTint="#FFFFFF"
+            android:text="@string/capture"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

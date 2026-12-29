@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GOCAM</string>
+    <string name="mode_natural">1:1 Natural</string>
+    <string name="mode_denoise">Denoise</string>
+    <string name="mode_clarity">Jernih</string>
+    <string name="mode_stabilizer">Stabilizer</string>
+    <string name="capture">Jepret</string>
+    <string name="switch_cam">Ganti</string>
+</resources>
